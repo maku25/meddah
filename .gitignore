@@ -1,0 +1,19 @@
+# Build .NET
+bin/
+obj/
+TestResults/
+
+# IDE
+.vs/
+.idea/
+*.user
+
+# Données locales
+/storage/
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets et configuration locale
+.env
+appsettings.Local.json
