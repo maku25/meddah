@@ -1,0 +1,21 @@
+﻿@inherits LayoutComponentBase
+
+<div class="shell">
+    <aside class="sidebar">
+        <NavMenu />
+    </aside>
+
+    <div class="main">
+        <TopBar />
+
+        <main class="content">
+            @Body
+        </main>
+    </div>
+</div>
+
+<div id="blazor-error-ui">
+    Une erreur est survenue.
+    <a href="" class="reload">Recharger</a>
+    <a class="dismiss">X</a>
+</div>

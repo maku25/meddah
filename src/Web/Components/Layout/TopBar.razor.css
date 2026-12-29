@@ -1,0 +1,21 @@
+.topbar {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background: white;
+    border-bottom: 1px solid #d5dbe1;
+}
+
+.badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: #d9f2e3;
+    color: #14532d;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.locale {
+    margin-left: auto;
+}

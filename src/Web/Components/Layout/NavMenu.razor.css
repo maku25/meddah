@@ -1,0 +1,25 @@
+.brand {
+    margin: 0 0 1.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+}
+
+nav ::deep a {
+    display: block;
+    margin-bottom: 0.25rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: 6px;
+    color: #d5dbe1;
+    text-decoration: none;
+}
+
+nav ::deep a:hover {
+    background: #323f4b;
+}
+
+nav ::deep a.active {
+    background: #3e4c59;
+    color: white;
+    font-weight: 600;
+}
